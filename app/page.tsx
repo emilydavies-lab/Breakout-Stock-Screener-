@@ -66,7 +66,7 @@ export default function Home() {
       <section className="bg-paper">
         <div className="mx-auto flex max-w-6xl flex-col px-6 pt-16 pb-[62px] sm:px-10 sm:pt-20 sm:pb-[84px]">
           <div className="flex flex-1 flex-col gap-10 sm:flex-row sm:justify-between">
-            <h1 className="max-w-[600px] self-start font-display text-6xl font-medium leading-[1.1] tracking-tight sm:text-7xl">
+            <h1 className="max-w-[600px] self-start font-display text-5xl font-medium uppercase leading-[1.15] tracking-[0.06em] sm:text-6xl">
               Over two decades investing in exceptional companies built to
               grow.
             </h1>

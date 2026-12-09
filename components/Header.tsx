@@ -17,11 +17,13 @@ export default function Header() {
   return (
     <header className="bg-paper">
       <div className="mx-auto grid max-w-6xl grid-cols-1 items-center gap-4 px-6 py-6 sm:grid-cols-[auto_1fr_auto] sm:gap-8 sm:px-10">
-        <Link
-          href="/"
-          className="font-body text-lg font-bold uppercase tracking-[0.08em] text-ink"
-        >
-          Linde Equity
+        <Link href="/" className="flex items-center">
+          <img
+            src="/images/linde-equity-wordmark.png"
+            alt="Linde Equity"
+            className="h-7 w-auto object-contain"
+            style={{ filter: "brightness(0)" }}
+          />
         </Link>
         <nav className="flex justify-center">
           <ul className="flex flex-wrap items-center justify-center gap-x-8 gap-y-2 font-body text-[13px] uppercase tracking-[0.1em] text-ink-soft">

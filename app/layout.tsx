@@ -1,20 +1,22 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Inter, IBM_Plex_Mono } from "next/font/google";
+import { Raleway, EB_Garamond, IBM_Plex_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import GlobalFundBand from "@/components/GlobalFundBand";
 import AnnouncementBanner from "@/components/AnnouncementBanner";
 
-const canela = Cormorant_Garamond({
+const canela = EB_Garamond({
   variable: "--font-canela",
   subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
+  weight: ["400", "500", "600"],
+  style: ["normal", "italic"],
 });
 
-const sohne = Inter({
+const sohne = Raleway({
   variable: "--font-sohne",
   subsets: ["latin"],
+  weight: ["300", "400", "500", "600"],
 });
 
 const monoAccent = IBM_Plex_Mono({
