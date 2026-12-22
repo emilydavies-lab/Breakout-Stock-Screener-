@@ -45,10 +45,10 @@ export default function Header() {
           </ul>
         </nav>
         <Link
-          href="/performance"
+          href="/contact"
           className="inline-flex items-center justify-center justify-self-start rounded-full bg-ink px-5 py-2.5 font-body text-sm text-white transition-opacity hover:opacity-80 sm:justify-self-end"
         >
-          Explore the Linde Equity Fund &rarr;
+          Become a client
         </Link>
       </div>
     </header>

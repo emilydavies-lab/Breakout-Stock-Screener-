@@ -37,13 +37,13 @@ export default function FundBand({
         Linde Equity Fund
       </p>
       <p className="font-mono text-sm text-white/60">
-        Learn more about investing in the Fund
+        30-40 companies. One portfolio.
       </p>
       <Link
         href="/performance"
-        className="inline-flex items-center justify-center border border-white px-6 py-2 font-body text-sm text-white transition-opacity hover:opacity-70"
+        className="inline-flex items-center justify-center whitespace-nowrap border border-white px-6 py-2 font-body text-sm text-white transition-opacity hover:opacity-70"
       >
-        Explore the Linde Equity Fund &rarr;
+        Explore the fund &rarr;
       </Link>
     </div>
   );
