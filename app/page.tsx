@@ -71,9 +71,12 @@ export default function Home() {
             </h1>
             <div className="max-w-[400px] self-end">
               <p className="mt-20 text-right font-body text-[15px] leading-relaxed text-ink-soft sm:mt-24">
-                One fund. Our best ideas. Unconstrained by geography, sector,
-                or convention. Expanding access to investing in innovation
-                with responsible risk management.
+                We built our firm around one portfolio of our best ideas.
+              </p>
+              <p className="mt-4 text-right font-body text-[15px] leading-relaxed text-ink-soft">
+                For over two decades, we’ve helped our clients build wealth by
+                being selective about what we own and unconstrained by where we
+                invest.
               </p>
             </div>
           </div>
