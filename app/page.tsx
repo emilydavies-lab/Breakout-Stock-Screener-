@@ -65,20 +65,21 @@ export default function Home() {
       {/* Hero */}
       <section className="bg-paper">
         <div className="mx-auto flex max-w-6xl flex-col px-6 pt-16 pb-[62px] sm:px-10 sm:pt-20 sm:pb-[84px]">
-          <div className="flex flex-1 flex-col gap-10 sm:flex-row sm:items-center sm:justify-between lg:gap-6">
-            <h1 className="max-w-[600px] font-display text-6xl font-medium leading-[1.1] tracking-tight sm:text-7xl lg:max-w-none lg:shrink-0">
+          <div className="flex flex-1 flex-col gap-10 sm:flex-row sm:items-center sm:justify-between">
+            <h1 className="max-w-[600px] font-display text-6xl font-medium leading-[1.1] tracking-tight sm:shrink-0 sm:text-7xl">
               We invest in
               <br />
               exceptional
               <br />
-              companies{" "}
-              <span className="sm:whitespace-nowrap">built to grow.</span>
+              companies
+              <br />
+              built to grow.
             </h1>
-            <div className="max-w-[400px] self-end sm:self-auto">
-              <p className="mt-20 text-right font-body text-[15px] leading-relaxed text-ink-soft sm:mt-0">
+            <div className="max-w-[480px] self-end sm:self-auto">
+              <p className="mt-20 text-right font-body text-base leading-relaxed text-ink-soft sm:mt-0 lg:text-lg">
                 We built our firm around one portfolio of our best ideas.
               </p>
-              <p className="mt-4 text-right font-body text-[15px] leading-relaxed text-ink-soft">
+              <p className="mt-4 text-right font-body text-base leading-relaxed text-ink-soft lg:text-lg">
                 For over two decades, we’ve helped our clients build wealth by
                 being selective about what we own and unconstrained by where we
                 invest.
