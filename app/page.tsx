@@ -70,7 +70,8 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className="bg-paper">
-        <div className="mx-auto flex max-w-6xl flex-col px-6 pt-20 pb-[18px] sm:px-10 sm:pt-28 sm:pb-7 lg:pt-[136px] lg:pb-[52px]">
+        <div className="mx-auto flex max-w-6xl flex-col px-6 pt-20 pb-[18px] sm:px-10 sm:pt-24 sm:pb-3 lg:pt-[120px] lg:pb-9">
+          <p className="mb-6 font-body text-sm uppercase text-ink">Est. 2000</p>
           <div className="flex flex-1 flex-col gap-10 md:flex-row md:items-center md:justify-between">
             <h1 className="font-display text-6xl font-medium leading-[1.1] tracking-tight md:shrink-0 md:text-5xl lg:text-[64px]">
               We invest in
