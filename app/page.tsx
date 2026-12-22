@@ -67,7 +67,7 @@ export default function Home() {
         <div className="mx-auto flex max-w-6xl flex-col px-6 pt-16 pb-[62px] sm:px-10 sm:pt-20 sm:pb-[84px]">
           <div className="flex flex-1 flex-col gap-10 sm:flex-row sm:justify-between">
             <h1 className="max-w-[600px] self-start font-display text-6xl font-medium leading-[1.1] tracking-tight sm:text-7xl">
-              We invest in exceptional companies built to grow.
+              We invest in companies built to grow.
             </h1>
             <div className="max-w-[400px] self-end">
               <p className="mt-20 text-right font-body text-[15px] leading-relaxed text-ink-soft sm:mt-24">
