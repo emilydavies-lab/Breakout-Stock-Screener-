@@ -51,6 +51,12 @@ const STRATEGY_POINTS = [
   "Relentlessly curious. Always looking at what's emerging, what's being built, and where the next exceptional opportunity might be.",
 ];
 
+const PHILOSOPHY_STATS = [
+  { value: "25+", label: "Years of investment experience" },
+  { value: "30-40", label: "Carefully selected companies" },
+  { value: "1", label: "Portfolio of our best ideas" },
+];
+
 const HOLDINGS = [
   { name: "Microsoft", logo: "/images/logos/microsoft.png" },
   { name: "HubSpot", logo: "/images/logos/hubspot.png" },
@@ -94,7 +100,7 @@ export default function Home() {
       </section>
 
       {/* Our Portfolio */}
-      <section className="bg-paper-dim">
+      <section className="bg-paper">
         <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
           <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl">
             Our Portfolio
@@ -119,6 +125,51 @@ export default function Home() {
           >
             Contact Us for the full list of companies &rarr;
           </Link>
+        </div>
+      </section>
+
+      {/* Our Investment Philosophy */}
+      <section className="bg-paper-dim">
+        <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
+          <p className="font-body text-sm uppercase text-ink">
+            Our Investment Philosophy
+          </p>
+          <div className="mt-10 grid gap-10 sm:mt-14 md:grid-cols-12 md:gap-8">
+            <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl md:col-span-6">
+              Everything we
+              <br />
+              know about
+              <br />
+              investing.
+            </h2>
+            <div className="max-w-[480px] text-pretty font-body text-base leading-relaxed text-ink md:col-span-6 md:col-start-7 md:pt-3 lg:text-lg">
+              <p>
+                We invest with a long-term perspective, seeking businesses with
+                the potential to compound capital for years to come. Decades of
+                research, experience and independent thinking, distilled into a
+                carefully constructed portfolio of 30–40 companies.
+              </p>
+              <p className="mt-5">
+                Unconstrained by geography, sector or convention.
+              </p>
+              <Link
+                href="/philosophy"
+                className="mt-5 inline-block font-mono text-sm transition-opacity hover:opacity-60"
+              >
+                How we invest &rarr;
+              </Link>
+            </div>
+          </div>
+          <dl className="mt-14 flex flex-col gap-8 sm:mt-20 sm:flex-row sm:justify-between">
+            {PHILOSOPHY_STATS.map(({ value, label }) => (
+              <div key={label} className="flex flex-col-reverse gap-1">
+                <dt className="font-body text-base text-ink">{label}</dt>
+                <dd className="font-display text-4xl font-medium leading-tight lining-nums text-ink">
+                  {value}
+                </dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </section>
 
