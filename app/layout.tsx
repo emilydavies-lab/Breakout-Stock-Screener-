@@ -26,7 +26,7 @@ const monoAccent = IBM_Plex_Mono({
 export const metadata: Metadata = {
   title: "Linde Equity",
   description:
-    "Over two decades investing in exceptional companies built to grow. Independent, concentrated, conviction-driven investment management.",
+    "We invest in exceptional companies built to grow. Independent, concentrated, conviction-driven investment management.",
 };
 
 export default function RootLayout({
