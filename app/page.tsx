@@ -70,7 +70,7 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className="bg-paper">
-        <div className="mx-auto flex max-w-6xl flex-col px-6 pt-16 pb-[62px] sm:px-10 sm:pt-20 sm:pb-[84px]">
+        <div className="mx-auto flex max-w-6xl flex-col px-6 pt-24 pb-20 sm:px-10 sm:pt-32 md:pt-36 md:pb-[60px] lg:pt-48 lg:pb-[108px]">
           <div className="flex flex-1 flex-col gap-10 md:flex-row md:items-center md:justify-between">
             <h1 className="font-display text-6xl font-medium leading-[1.1] tracking-tight md:shrink-0 md:text-5xl lg:text-[64px]">
               We invest in
