@@ -84,9 +84,9 @@ export default function Home() {
                 We built our firm around one portfolio of our best ideas.
               </p>
               <p className="mt-4 text-right font-body text-base leading-relaxed text-ink-soft lg:text-lg">
-                For over two decades, we’ve helped our clients build wealth by
-                being selective about what we own and unconstrained by where we
-                invest.
+                For over two decades, we’ve helped our clients grow their
+                wealth by being selective about what we own and unconstrained
+                by where we invest.
               </p>
             </div>
           </div>
