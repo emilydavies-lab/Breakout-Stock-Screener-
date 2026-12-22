@@ -9,7 +9,7 @@ export const metadata: Metadata = {
 const HEADLINE_STATS = [
   { label: "Inception", value: "October 2016" },
   { label: "Holdings", value: "30–40 Stocks" },
-  { label: "Annualized Return Since Inception", value: "+10%" },
+  { label: "Annualized Return Since Inception", value: "+10.3%" },
 ];
 
 export default function PerformancePage() {

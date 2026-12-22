@@ -56,12 +56,12 @@ const CORE_BENEFITS = [
 ];
 
 const PERFORMANCE_SUMMARY = [
-  { period: "1 Year", value: "+12.6%" },
-  { period: "3 Year", value: "+10.1%" },
-  { period: "5 Year", value: "+6.3%" },
-  { period: "7 Year", value: "+10.4%" },
-  { period: "9 Year", value: "+9.9%" },
-  { period: "Inception", value: "+10.0%" },
+  { period: "1 Year", value: "+7.7%" },
+  { period: "3 Year", value: "+15.2%" },
+  { period: "5 Year", value: "+6.0%" },
+  { period: "7 Year", value: "+11.0%" },
+  { period: "9 Year", value: "+10.4%" },
+  { period: "Inception", value: "+10.3%" },
 ];
 
 const ANNUAL_RETURNS = [
@@ -110,7 +110,7 @@ export default function PerformanceSections() {
             Linde Equity Fund
           </h2>
           <p className="mt-4 font-mono text-sm uppercase tracking-[0.1em] text-ink-soft">
-            Annualized Return as of March 31, 2026 (net of fees).
+            Annualized Return as of September 30, 2026 (net of fees).
           </p>
 
           <h3 className="mt-16 font-display text-2xl font-medium tracking-tight">
