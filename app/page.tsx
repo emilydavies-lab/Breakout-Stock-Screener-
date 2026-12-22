@@ -100,7 +100,7 @@ export default function Home() {
       </section>
 
       {/* Our Portfolio */}
-      <section className="bg-paper">
+      <section className="bg-paper-dim">
         <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
           <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl">
             Our Portfolio
@@ -129,7 +129,7 @@ export default function Home() {
       </section>
 
       {/* Our Investment Philosophy */}
-      <section className="bg-paper-dim">
+      <section className="bg-paper">
         <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
           <p className="font-body text-sm uppercase text-ink">
             Our Investment Philosophy
@@ -174,7 +174,7 @@ export default function Home() {
       </section>
 
       {/* Insights */}
-      <section className="bg-paper">
+      <section className="bg-paper-dim">
         <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
           <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl">
             Insights
@@ -216,7 +216,7 @@ export default function Home() {
       </section>
 
       {/* Who We Work With */}
-      <section className="bg-paper-dim">
+      <section className="bg-paper">
         <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
           <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl">
             Who We Work With
@@ -245,7 +245,7 @@ export default function Home() {
       </section>
 
       {/* Our Strategy */}
-      <section className="bg-paper">
+      <section className="bg-paper-dim">
         <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
           <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl">
             Our Strategy
@@ -270,7 +270,7 @@ export default function Home() {
       </section>
 
       {/* The Linde Equity Fund */}
-      <section className="bg-paper-dim">
+      <section className="bg-paper">
         <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
           <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl">
             The Linde Equity Fund <em className="italic">unique approach</em>
