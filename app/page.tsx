@@ -89,8 +89,37 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Insights */}
+      {/* Our Portfolio */}
       <section className="bg-paper-dim">
+        <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
+          <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl">
+            Our Portfolio
+          </h2>
+          <p className="mt-6 max-w-xl font-body text-xl leading-relaxed text-ink-soft">
+            A few of the companies we own, defining what&rsquo;s next.
+          </p>
+          <div className="mt-12 flex flex-wrap items-center justify-between gap-y-8">
+            {HOLDINGS.map(({ name, logo }) => (
+              <img
+                key={name}
+                src={logo}
+                alt={name}
+                className="h-10 w-auto object-contain mix-blend-multiply"
+                style={{ filter: "grayscale(100%)" }}
+              />
+            ))}
+          </div>
+          <Link
+            href="/contact"
+            className="mt-12 inline-block border-b border-ink pb-1 font-body text-sm tracking-wide transition-opacity hover:opacity-60"
+          >
+            Contact Us for the full list of companies &rarr;
+          </Link>
+        </div>
+      </section>
+
+      {/* Insights */}
+      <section className="bg-paper">
         <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
           <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl">
             Insights
@@ -132,7 +161,7 @@ export default function Home() {
       </section>
 
       {/* Who We Work With */}
-      <section className="bg-paper">
+      <section className="bg-paper-dim">
         <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
           <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl">
             Who We Work With
@@ -161,7 +190,7 @@ export default function Home() {
       </section>
 
       {/* Our Strategy */}
-      <section className="bg-paper-dim">
+      <section className="bg-paper">
         <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
           <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl">
             Our Strategy
@@ -181,35 +210,6 @@ export default function Home() {
           >
             Learn More about the structural benefits of investing in the
             Linde Equity Fund. &rarr;
-          </Link>
-        </div>
-      </section>
-
-      {/* Our Portfolio */}
-      <section className="bg-paper">
-        <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
-          <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl">
-            Our Portfolio
-          </h2>
-          <p className="mt-6 max-w-xl font-body text-xl leading-relaxed text-ink-soft">
-            A few of the companies we own, defining what&rsquo;s next.
-          </p>
-          <div className="mt-12 flex flex-wrap items-center justify-between gap-y-8">
-            {HOLDINGS.map(({ name, logo }) => (
-              <img
-                key={name}
-                src={logo}
-                alt={name}
-                className="h-10 w-auto object-contain"
-                style={{ filter: "grayscale(100%)" }}
-              />
-            ))}
-          </div>
-          <Link
-            href="/contact"
-            className="mt-12 inline-block border-b border-ink pb-1 font-body text-sm tracking-wide transition-opacity hover:opacity-60"
-          >
-            Contact Us for the full list of companies &rarr;
           </Link>
         </div>
       </section>
