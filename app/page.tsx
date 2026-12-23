@@ -130,25 +130,22 @@ export default function Home() {
 
       {/* Our Investment Philosophy */}
       <section className="bg-paper">
-        <div className="mx-auto max-w-6xl px-6 text-center pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
+        <div className="mx-auto max-w-6xl px-6 text-center py-20 sm:px-10 sm:py-28">
           <p className="font-body text-[13px] leading-5 uppercase tracking-[0.06em] text-ink/70">
             Our Investment Philosophy
           </p>
           <div className="mt-6 flex flex-col items-center gap-5 sm:mt-8 sm:gap-[22px]">
             <h2 className="font-display text-5xl font-medium leading-tight tracking-tight text-balance sm:text-6xl">
-              Everything we know{" "}
-              <br className="hidden sm:inline" />
-              about investing.
+              We start with the business.
             </h2>
-            <div className="max-w-[560px] text-balance font-body text-base leading-relaxed text-ink lg:text-lg">
+            <div className="max-w-[600px] text-balance font-body text-base leading-relaxed text-ink lg:text-lg">
               <p>
-                Decades of research, experience and independent thinking,
-                distilled into a single portfolio of our{" "}
-                <span className="whitespace-nowrap">highest-conviction</span>{" "}
-                ideas.
+                What makes it exceptional? How much room does it have to grow?{" "}
+                <br className="hidden sm:inline" />
+                And what are we paying for that opportunity?
               </p>
-              <p className="mt-5">
-                Unconstrained by geography, sector or convention.
+              <p className="mt-5 font-medium">
+                That&rsquo;s where our investment decisions begin.
               </p>
               <Link
                 href="/philosophy"
