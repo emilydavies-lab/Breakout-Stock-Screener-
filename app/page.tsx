@@ -145,10 +145,9 @@ export default function Home() {
             </h2>
             <div className="max-w-[480px] text-pretty font-body text-base leading-relaxed text-ink md:col-span-6 md:col-start-7 md:pt-3 lg:text-lg">
               <p>
-                We invest with a long-term perspective, seeking businesses with
-                the potential to compound capital for years to come. Decades of
-                research, experience and independent thinking, distilled into a
-                carefully constructed portfolio of 30–40 companies.
+                Decades of research, experience and independent thinking,
+                distilled into a single portfolio of our highest-conviction
+                ideas.
               </p>
               <p className="mt-5">
                 Unconstrained by geography, sector or convention.
