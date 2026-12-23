@@ -211,7 +211,7 @@ export default function Home() {
             href="/insights"
             className="mt-12 inline-block border-b border-ink pb-1 font-body text-sm tracking-wide transition-opacity hover:opacity-60"
           >
-            View More &rarr;
+            View More Insights &rarr;
           </Link>
         </div>
       </section>
