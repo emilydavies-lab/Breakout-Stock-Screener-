@@ -129,19 +129,17 @@ export default function Home() {
 
       {/* Our Investment Philosophy */}
       <section className="bg-paper">
-        <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
+        <div className="mx-auto max-w-6xl px-6 text-center pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
           <p className="font-body text-sm uppercase text-ink">
             Our Investment Philosophy
           </p>
-          <div className="mt-10 grid gap-10 sm:mt-14 md:grid-cols-12 md:gap-8">
-            <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl md:col-span-6">
-              Everything we
-              <br />
-              know about
-              <br />
-              investing.
+          <div className="mt-6 flex flex-col items-center gap-8 sm:mt-8 sm:gap-10">
+            <h2 className="font-display text-5xl font-medium leading-tight tracking-tight text-balance sm:text-6xl">
+              Everything we know{" "}
+              <br className="hidden sm:inline" />
+              about investing.
             </h2>
-            <div className="max-w-[480px] text-pretty font-body text-base leading-relaxed text-ink md:col-span-6 md:col-start-7 md:pt-3 lg:text-lg">
+            <div className="max-w-[560px] text-balance font-body text-base leading-relaxed text-ink lg:text-lg">
               <p>
                 Decades of research, experience and independent thinking,
                 distilled into a single portfolio of our{" "}
