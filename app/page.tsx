@@ -139,11 +139,17 @@ export default function Home() {
               <span className="inline-block">We search broadly.</span>{" "}
               <span className="inline-block">We invest selectively.</span>
             </h2>
-            <div className="max-w-[600px] text-balance font-body text-base leading-relaxed text-ink lg:text-lg">
+            <div className="max-w-[680px] text-balance font-body text-base leading-relaxed text-ink lg:text-lg">
               <p>
-                From a world of investment opportunities, we select just{" "}
-                <span className="whitespace-nowrap">30–40</span> businesses based
-                on their quality, growth potential and valuation.
+                <span className="block text-balance">
+                  A relentless search for businesses with proven track records
+                  and the opportunity to reinvest capital at superior rates of
+                  return,{" "}
+                  <span className="whitespace-nowrap">year after year.</span>
+                </span>{" "}
+                <span className="block text-balance">
+                  Guided by judgement developed over decades of investing.
+                </span>
               </p>
               <Link
                 href="/philosophy"
