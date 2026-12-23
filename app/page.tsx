@@ -174,8 +174,43 @@ export default function Home() {
         </div>
       </section>
 
-      {/* How We Think */}
+      {/* Our Track Record */}
       <section className="bg-paper-dim">
+        <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
+          <p className="font-body text-sm uppercase text-ink">
+            Our Track Record
+          </p>
+          <div className="mt-10 grid gap-12 sm:mt-14 md:grid-cols-12 md:gap-8">
+            <div className="md:col-span-6">
+              <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl md:text-5xl lg:text-6xl">
+                Compounding
+                <br />
+                with conviction.
+              </h2>
+              <Link
+                href="/performance"
+                className="mt-8 inline-block border-b border-ink pb-1 font-body text-sm tracking-wide transition-opacity hover:opacity-60"
+              >
+                Explore our performance &rarr;
+              </Link>
+            </div>
+            <div className="md:col-span-6 md:col-start-7">
+              <p className="font-display text-5xl font-medium leading-tight tracking-tight lining-nums text-ink sm:text-6xl md:text-5xl lg:text-6xl">
+                10.3%
+              </p>
+              <p className="mt-4 font-body text-base leading-relaxed text-ink lg:text-lg">
+                Annualized net fund return since inception.
+              </p>
+              <p className="mt-1 font-body text-sm leading-relaxed text-ink-soft">
+                As at September 30, 2026
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* How We Think */}
+      <section className="bg-paper">
         <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
           <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl">
             How We Think
@@ -213,41 +248,6 @@ export default function Home() {
           >
             View More Insights &rarr;
           </Link>
-        </div>
-      </section>
-
-      {/* Our Track Record */}
-      <section className="bg-paper">
-        <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
-          <p className="font-body text-sm uppercase text-ink">
-            Our Track Record
-          </p>
-          <div className="mt-10 grid gap-12 sm:mt-14 md:grid-cols-12 md:gap-8">
-            <div className="md:col-span-6">
-              <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl md:text-5xl lg:text-6xl">
-                Compounding
-                <br />
-                with conviction.
-              </h2>
-              <Link
-                href="/performance"
-                className="mt-8 inline-block border-b border-ink pb-1 font-body text-sm tracking-wide transition-opacity hover:opacity-60"
-              >
-                Explore our performance &rarr;
-              </Link>
-            </div>
-            <div className="md:col-span-6 md:col-start-7">
-              <p className="font-display text-5xl font-medium leading-tight tracking-tight lining-nums text-ink sm:text-6xl md:text-5xl lg:text-6xl">
-                10.3%
-              </p>
-              <p className="mt-4 font-body text-base leading-relaxed text-ink lg:text-lg">
-                Annualized net fund return since inception.
-              </p>
-              <p className="mt-1 font-body text-sm leading-relaxed text-ink-soft">
-                As at September 30, 2026
-              </p>
-            </div>
-          </div>
         </div>
       </section>
 
@@ -301,29 +301,6 @@ export default function Home() {
           >
             Learn More about the structural benefits of investing in the
             Linde Equity Fund. &rarr;
-          </Link>
-        </div>
-      </section>
-
-      {/* The Linde Equity Fund */}
-      <section className="bg-paper-dim">
-        <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
-          <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl">
-            The Linde Equity Fund <em className="italic">unique approach</em>
-          </h2>
-          <p className="mt-6 max-w-2xl font-body text-xl leading-relaxed text-ink-soft">
-            A consistent track record, built over time.
-          </p>
-          <p className="mt-6 font-body text-lg leading-relaxed text-ink-soft">
-            Through bull markets and bear markets, through volatility and
-            uncertainty. We follow a disciplined approach that compounds
-            wealth over the long term.
-          </p>
-          <Link
-            href="/performance"
-            className="mt-8 inline-block border-b border-ink pb-1 font-body text-sm tracking-wide transition-opacity hover:opacity-60"
-          >
-            View Performance &rarr;
           </Link>
         </div>
       </section>
