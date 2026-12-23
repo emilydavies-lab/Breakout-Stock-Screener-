@@ -51,12 +51,6 @@ const STRATEGY_POINTS = [
   "Relentlessly curious. Always looking at what's emerging, what's being built, and where the next exceptional opportunity might be.",
 ];
 
-const PHILOSOPHY_STATS = [
-  { value: "25+", label: "Years of investment experience" },
-  { value: "30-40", label: "Carefully selected companies" },
-  { value: "1", label: "Portfolio of our best ideas" },
-];
-
 const HOLDINGS = [
   { name: "Microsoft", logo: "/images/logos/microsoft.png" },
   { name: "HubSpot", logo: "/images/logos/hubspot.png" },
@@ -165,16 +159,6 @@ export default function Home() {
               </Link>
             </div>
           </div>
-          <dl className="mt-14 flex flex-col gap-8 sm:mt-20 sm:flex-row sm:justify-between">
-            {PHILOSOPHY_STATS.map(({ value, label }) => (
-              <div key={label} className="flex flex-col-reverse gap-1">
-                <dt className="font-body text-base text-ink">{label}</dt>
-                <dd className="font-display text-4xl font-medium leading-tight lining-nums text-ink">
-                  {value}
-                </dd>
-              </div>
-            ))}
-          </dl>
         </div>
       </section>
 
