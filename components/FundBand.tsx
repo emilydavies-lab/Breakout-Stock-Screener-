@@ -31,16 +31,14 @@ export default function FundBand({
     );
   }
 
-  // Spans the full page container so its padding matches the page grid and the
-  // text and button line up with the logo and nav button above.
   if (variant === "hero") {
     return (
-      <div className="mx-auto flex max-w-6xl flex-col items-start gap-6 bg-ink px-6 py-8 sm:flex-row sm:items-center sm:justify-between sm:px-10">
+      <div className="flex w-full flex-col items-start gap-5 bg-ink px-6 py-7 sm:flex-row sm:items-center sm:justify-between sm:px-10">
         <div>
-          <p className="font-mono text-base font-bold uppercase tracking-[0.1em] text-white">
+          <p className="font-mono text-sm font-bold uppercase tracking-[0.1em] text-white">
             Linde Equity Fund
           </p>
-          <p className="mt-2 font-mono text-sm text-white/70">
+          <p className="mt-1.5 font-mono text-sm text-white/70">
             30-40 companies. One portfolio.
           </p>
         </div>
