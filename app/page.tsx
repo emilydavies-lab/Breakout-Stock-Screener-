@@ -146,7 +146,8 @@ export default function Home() {
             <div className="max-w-[480px] text-pretty font-body text-base leading-relaxed text-ink md:col-span-6 md:col-start-7 md:pt-3 lg:text-lg">
               <p>
                 Decades of research, experience and independent thinking,
-                distilled into a single portfolio of our highest-conviction
+                distilled into a single portfolio of our{" "}
+                <span className="whitespace-nowrap">highest-conviction</span>{" "}
                 ideas.
               </p>
               <p className="mt-5">
