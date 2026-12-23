@@ -51,12 +51,13 @@ const STRATEGY_POINTS = [
   "Relentlessly curious. Always looking at what's emerging, what's being built, and where the next exceptional opportunity might be.",
 ];
 
+// Widths balance the optical size of each logo, so they are not equal.
 const HOLDINGS = [
-  { name: "Microsoft", logo: "/images/logos/microsoft.png" },
-  { name: "HubSpot", logo: "/images/logos/hubspot.png" },
-  { name: "Uber", logo: "/images/logos/uber.png" },
-  { name: "Aritzia", logo: "/images/logos/aritzia.png" },
-  { name: "Blue Owl", logo: "/images/logos/blue-owl.png" },
+  { name: "Microsoft", logo: "/images/logos/microsoft.svg", width: 138 },
+  { name: "HubSpot", logo: "/images/logos/hubspot.svg", width: 118 },
+  { name: "Uber", logo: "/images/logos/uber.svg", width: 78 },
+  { name: "Aritzia", logo: "/images/logos/aritzia.png", width: 124 },
+  { name: "Blue Owl", logo: "/images/logos/blue-owl.png", width: 168 },
 ];
 
 export default function Home() {
@@ -99,22 +100,22 @@ export default function Home() {
       </section>
 
       {/* Our Portfolio */}
-      <section className="bg-paper-dim">
+      <section className="bg-[#f7f7f7]">
         <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
           <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl">
             Our Portfolio
           </h2>
           <p className="mt-6 max-w-xl font-body text-xl leading-relaxed text-ink-soft">
-            A few of the companies we own, defining what&rsquo;s next.
+            A selection of the businesses we invest in.
           </p>
-          <div className="mt-12 flex flex-wrap items-center justify-between gap-y-8">
-            {HOLDINGS.map(({ name, logo }) => (
+          <div className="mt-12 grid grid-cols-2 items-center justify-items-start gap-x-8 gap-y-10 sm:mt-14 sm:grid-cols-3 lg:flex lg:justify-between">
+            {HOLDINGS.map(({ name, logo, width }) => (
               <img
                 key={name}
                 src={logo}
                 alt={name}
-                className="h-10 w-auto object-contain mix-blend-multiply"
-                style={{ filter: "grayscale(100%)" }}
+                width={width}
+                className="h-auto max-w-full"
               />
             ))}
           </div>
@@ -161,36 +162,34 @@ export default function Home() {
       </section>
 
       {/* Our Track Record */}
-      <section className="bg-paper-dim">
-        <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
-          <p className="font-body text-sm uppercase text-ink">
+      <section className="bg-ink text-white">
+        <div className="mx-auto max-w-6xl px-6 py-20 sm:px-10 sm:py-28 lg:py-32">
+          <p className="font-body text-[13px] leading-5 uppercase tracking-[0.06em] text-white/60">
             Our Track Record
           </p>
-          <div className="mt-10 grid gap-12 sm:mt-14 md:grid-cols-12 md:gap-8">
-            <div className="md:col-span-6">
-              <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl md:text-5xl lg:text-6xl">
-                Compounding
-                <br />
-                with conviction.
-              </h2>
-              <Link
-                href="/performance"
-                className="mt-8 inline-block border-b border-ink pb-1 font-body text-sm tracking-wide transition-opacity hover:opacity-60"
-              >
-                Explore our performance &rarr;
-              </Link>
-            </div>
-            <div className="md:col-span-6 md:col-start-7">
-              <p className="font-display text-5xl font-medium leading-tight tracking-tight lining-nums text-ink sm:text-6xl md:text-5xl lg:text-6xl">
+          <div className="mt-8 grid gap-y-12 sm:mt-12 md:grid-cols-2 md:grid-rows-[auto_1fr] md:gap-x-8 md:gap-y-10">
+            <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl md:text-5xl lg:text-6xl">
+              Compounding
+              <br />
+              with conviction.
+            </h2>
+            <div className="md:col-start-2 md:row-span-2 md:row-start-1">
+              <p className="-ml-[0.05em] font-display text-[128px] font-medium leading-[0.8] tracking-tight lining-nums sm:text-[160px] md:text-[144px] lg:text-[208px]">
                 10.3%
               </p>
-              <p className="mt-4 font-body text-base leading-relaxed text-ink lg:text-lg">
-                Annualized net fund return since inception.
+              <p className="mt-8 text-balance font-body text-base leading-relaxed lg:mt-10 lg:text-lg">
+                Annualized Returns as of September 30, 2026 (after fees)
               </p>
-              <p className="mt-1 font-body text-sm leading-relaxed text-ink-soft">
-                As at September 30, 2026
+              <p className="mt-1 font-body text-sm leading-relaxed text-white/60">
+                Fund inception: Oct 2016
               </p>
             </div>
+            <Link
+              href="/performance"
+              className="justify-self-start self-start border-b border-white pb-1 font-body text-sm tracking-wide transition-opacity hover:opacity-60"
+            >
+              Explore our performance &rarr;
+            </Link>
           </div>
         </div>
       </section>
