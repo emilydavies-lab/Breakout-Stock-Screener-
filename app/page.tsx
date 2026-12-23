@@ -167,26 +167,26 @@ export default function Home() {
           <p className="font-body text-[13px] leading-5 uppercase tracking-[0.06em] text-white/60">
             Our Track Record
           </p>
-          <div className="mt-8 grid gap-y-12 sm:mt-12 md:grid-cols-2 md:grid-rows-[auto_1fr] md:gap-x-8 md:gap-y-10">
+          <div className="mt-8 grid gap-y-12 sm:mt-12 md:grid-cols-2 md:grid-rows-[auto_1fr] md:gap-x-8 md:gap-y-8">
             <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl md:text-5xl lg:text-6xl">
               Compounding
               <br />
               with conviction.
             </h2>
             <div className="md:col-start-2 md:row-span-2 md:row-start-1">
-              <p className="-ml-[0.05em] font-display text-[128px] font-medium leading-[0.8] tracking-tight lining-nums sm:text-[160px] md:text-[144px] lg:text-[208px]">
+              <p className="-ml-[0.05em] font-display text-[112px] font-medium leading-[0.8] tracking-tight lining-nums sm:text-[140px] md:text-[126px] lg:text-[180px]">
                 10.3%
               </p>
-              <p className="mt-8 text-balance font-body text-base leading-relaxed lg:mt-10 lg:text-lg">
-                Annualized Returns as of September 30, 2026 (after fees)
+              <p className="mt-6 text-balance font-body text-[15px] leading-6 lg:mt-7 lg:text-lg lg:leading-7">
+                Annualized return since inception, net of fees
               </p>
-              <p className="mt-1 font-body text-sm leading-relaxed text-white/60">
-                Fund inception: Oct 2016
+              <p className="mt-1 font-body text-[13px] leading-6 text-white/60 lg:text-sm/6">
+                October 2016 &ndash; September 30, 2026
               </p>
             </div>
             <Link
               href="/performance"
-              className="justify-self-start self-start border-b border-white pb-1 font-body text-sm tracking-wide transition-opacity hover:opacity-60"
+              className="justify-self-start self-end border-b border-white md:-mb-0.5 pb-1 font-body text-sm tracking-wide transition-opacity hover:opacity-60"
             >
               Explore our performance &rarr;
             </Link>
