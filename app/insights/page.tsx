@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "Insights — Linde Equity",
+  title: "How We Think — Linde Equity",
 };
 
 const INSIGHTS = [
@@ -28,7 +28,7 @@ export default function InsightsPage() {
     <section className="bg-paper-dim">
       <div className="mx-auto max-w-6xl px-6 py-28 sm:px-10 sm:py-36">
         <h1 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl">
-          Insights
+          How We Think
         </h1>
         <div className="mt-12 border-t border-ink-line">
           {INSIGHTS.map(({ date, title, subtitle }) => (

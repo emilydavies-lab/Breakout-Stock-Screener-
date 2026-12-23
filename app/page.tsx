@@ -174,11 +174,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Insights */}
+      {/* How We Think */}
       <section className="bg-paper-dim">
         <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
           <h2 className="font-display text-5xl font-medium leading-tight tracking-tight sm:text-6xl">
-            Insights
+            How We Think
           </h2>
           <div className="mt-3 border-t border-ink-line">
             {INSIGHTS.map(({ date, title, subtitle, image }) => (
@@ -211,7 +211,7 @@ export default function Home() {
             href="/insights"
             className="mt-12 inline-block border-b border-ink pb-1 font-body text-sm tracking-wide transition-opacity hover:opacity-60"
           >
-            View More Insights &rarr;
+            View More &rarr;
           </Link>
         </div>
       </section>
