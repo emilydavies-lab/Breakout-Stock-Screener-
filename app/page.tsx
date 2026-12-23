@@ -84,7 +84,7 @@ export default function Home() {
                 built to grow.
               </h1>
             </div>
-            <div className="max-w-[480px] lg:mb-2.5 lg:max-w-none">
+            <div className="max-w-[480px] lg:mb-2.5 lg:max-w-none xl:-mr-11">
               <p className="text-balance font-body text-lg font-medium leading-snug text-ink">
                 We built our firm around one portfolio of our best ideas.
               </p>
@@ -99,7 +99,7 @@ export default function Home() {
       </section>
 
       <section className="bg-paper">
-        <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
+        <div className="mx-auto max-w-6xl px-6 pt-20 pb-[72px] sm:px-10 sm:pt-[108px] sm:pb-24 lg:pt-[124px] lg:pb-[120px]">
           <FundBand variant="hero" />
         </div>
       </section>

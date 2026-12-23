@@ -35,10 +35,10 @@ export default function FundBand({
     return (
       <div className="flex w-full flex-col items-start gap-5 bg-ink px-6 py-7 sm:flex-row sm:items-center sm:justify-between sm:px-10">
         <div>
-          <p className="font-mono text-sm font-bold uppercase tracking-[0.1em] text-white">
+          <p className="font-body text-sm font-semibold uppercase tracking-[0.08em] text-white">
             Linde Equity Fund
           </p>
-          <p className="mt-1.5 font-mono text-sm text-white/70">
+          <p className="mt-1.5 font-body text-sm text-white/70">
             30-40 companies. One portfolio.
           </p>
         </div>
