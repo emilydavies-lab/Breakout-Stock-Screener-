@@ -134,26 +134,20 @@ export default function Home() {
           <p className="font-body text-[13px] leading-5 uppercase tracking-[0.06em] text-ink/70">
             Our Investment Philosophy
           </p>
-          <div className="mt-6 flex flex-col items-center gap-5 sm:mt-8 sm:gap-[22px]">
-            <h2 className="font-display text-[40px] font-medium leading-tight tracking-tight sm:text-6xl">
-              <span className="block text-balance">We search broadly.</span>{" "}
-              <span className="block text-balance">We invest selectively.</span>
+          <div className="mt-6 flex flex-col items-center gap-5 sm:mt-8 sm:gap-7">
+            <h2 className="font-display text-[40px] font-medium leading-tight tracking-tight sm:text-6xl xl:text-[68px]">
+              <span className="inline-block">We search broadly.</span>{" "}
+              <span className="inline-block">We invest selectively.</span>
             </h2>
             <div className="max-w-[600px] text-balance font-body text-base leading-relaxed text-ink lg:text-lg">
               <p>
-                Unconstrained by geography, sector or convention, we are
-                continually searching for exceptional investment opportunities.
-              </p>
-              <p className="mt-5">
-                <span className="block">What makes a business exceptional?</span>{" "}
-                <span className="block">How much room does it have to grow?</span>{" "}
-                <span className="block text-balance">
-                  And what are we paying for that opportunity?
-                </span>
+                From a world of investment opportunities, we select just{" "}
+                <span className="whitespace-nowrap">30–40</span> businesses based
+                on their quality, growth potential and valuation.
               </p>
               <Link
                 href="/philosophy"
-                className="mt-5 inline-block font-body text-sm transition-opacity hover:opacity-60"
+                className="mt-7 inline-block font-body text-sm transition-opacity hover:opacity-60"
               >
                 How we invest &rarr;
               </Link>
