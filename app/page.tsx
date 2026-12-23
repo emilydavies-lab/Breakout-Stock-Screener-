@@ -135,17 +135,21 @@ export default function Home() {
             Our Investment Philosophy
           </p>
           <div className="mt-6 flex flex-col items-center gap-5 sm:mt-8 sm:gap-[22px]">
-            <h2 className="font-display text-5xl font-medium leading-tight tracking-tight text-balance sm:text-6xl">
-              We start with the business.
+            <h2 className="font-display text-[40px] font-medium leading-tight tracking-tight sm:text-6xl">
+              <span className="block text-balance">We search broadly.</span>{" "}
+              <span className="block text-balance">We invest selectively.</span>
             </h2>
             <div className="max-w-[600px] text-balance font-body text-base leading-relaxed text-ink lg:text-lg">
               <p>
-                What makes it exceptional? How much room does it have to grow?{" "}
-                <br className="hidden sm:inline" />
-                And what are we paying for that opportunity?
+                Unconstrained by geography, sector or convention, we are
+                continually searching for exceptional investment opportunities.
               </p>
-              <p className="mt-5 font-medium">
-                That&rsquo;s where our investment decisions begin.
+              <p className="mt-5">
+                <span className="block">What makes a business exceptional?</span>{" "}
+                <span className="block">How much room does it have to grow?</span>{" "}
+                <span className="block text-balance">
+                  And what are we paying for that opportunity?
+                </span>
               </p>
               <Link
                 href="/philosophy"
