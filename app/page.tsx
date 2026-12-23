@@ -70,21 +70,25 @@ export default function Home() {
     <>
       {/* Hero */}
       <section className="bg-paper">
-        <div className="mx-auto flex max-w-6xl flex-col px-6 pt-20 pb-[18px] sm:px-10 sm:pt-24 sm:pb-3 lg:pt-[120px] lg:pb-9">
-          <p className="mb-6 font-body text-sm uppercase text-ink">Est. 2000</p>
-          <div className="flex flex-1 flex-col gap-10 md:flex-row md:items-center md:justify-between">
-            <h1 className="font-display text-6xl font-medium leading-[1.1] tracking-tight md:shrink-0 md:text-5xl lg:text-[64px]">
-              We invest in
-              <br />
-              exceptional companies
-              <br />
-              built to grow.
-            </h1>
-            <div className="max-w-[480px] self-end md:self-auto">
-              <p className="mt-20 text-right font-body text-base leading-relaxed text-ink-soft md:mt-0 lg:text-lg">
+        <div className="mx-auto max-w-6xl px-6 pt-20 pb-2 sm:px-10 sm:pt-24 sm:pb-0 lg:pt-[120px] lg:pb-3">
+          <div className="grid gap-12 lg:grid-cols-[3fr_2fr] lg:items-end">
+            <div>
+              <p className="mb-6 font-body text-sm uppercase text-ink">
+                Est. 2000
+              </p>
+              <h1 className="font-display text-6xl font-medium leading-[1.1] tracking-tight lg:text-[64px]">
+                We invest in
+                <br />
+                exceptional companies
+                <br />
+                built to grow.
+              </h1>
+            </div>
+            <div className="max-w-[480px] border-t border-ink/20 pt-6 lg:mb-2 lg:max-w-none">
+              <p className="text-pretty font-body text-xl leading-snug text-ink lg:text-[22px]">
                 We built our firm around one portfolio of our best ideas.
               </p>
-              <p className="mt-4 text-right font-body text-base leading-relaxed text-ink-soft lg:text-lg">
+              <p className="mt-4 text-pretty font-body text-base leading-relaxed text-ink/70">
                 For over two decades, we’ve helped our clients grow their
                 wealth by being selective about what we own and unconstrained
                 by where we invest.
