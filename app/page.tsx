@@ -99,8 +99,8 @@ export default function Home() {
       </section>
 
       <section className="bg-paper">
-        <div className="mx-auto max-w-6xl px-6 pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
-          <FundBand />
+        <div className="pt-[62px] pb-[62px] sm:pt-[84px] sm:pb-[84px]">
+          <FundBand variant="hero" />
         </div>
       </section>
 
