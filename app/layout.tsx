@@ -1,26 +1,31 @@
 import type { Metadata } from "next";
-import { Cormorant_Garamond, Inter, IBM_Plex_Mono } from "next/font/google";
+import localFont from "next/font/local";
 import "./globals.css";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import GlobalFundBand from "@/components/GlobalFundBand";
 import AnnouncementBanner from "@/components/AnnouncementBanner";
 
-const canela = Cormorant_Garamond({
+// Latin subsets, stored in the repository so builds don't depend on Google Fonts.
+const canela = localFont({
   variable: "--font-canela",
-  subsets: ["latin"],
-  weight: ["300", "400", "500", "600"],
+  src: "./fonts/CormorantGaramond-latin.woff2",
+  weight: "300 600",
+  adjustFontFallback: "Times New Roman",
 });
 
-const sohne = Inter({
+const sohne = localFont({
   variable: "--font-sohne",
-  subsets: ["latin"],
+  src: "./fonts/Inter-latin.woff2",
+  weight: "100 900",
 });
 
-const monoAccent = IBM_Plex_Mono({
+const monoAccent = localFont({
   variable: "--font-mono-accent",
-  subsets: ["latin"],
-  weight: ["400", "500"],
+  src: [
+    { path: "./fonts/IBMPlexMono-Regular-latin.woff2", weight: "400" },
+    { path: "./fonts/IBMPlexMono-Medium-latin.woff2", weight: "500" },
+  ],
 });
 
 export const metadata: Metadata = {
