@@ -130,10 +130,10 @@ export default function Home() {
       {/* Our Investment Philosophy */}
       <section className="bg-paper">
         <div className="mx-auto max-w-6xl px-6 text-center pt-[62px] pb-[62px] sm:px-10 sm:pt-[84px] sm:pb-[84px]">
-          <p className="font-body text-sm uppercase text-ink">
+          <p className="font-body text-[13px] leading-5 uppercase tracking-[0.06em] text-ink/70">
             Our Investment Philosophy
           </p>
-          <div className="mt-6 flex flex-col items-center gap-8 sm:mt-8 sm:gap-10">
+          <div className="mt-6 flex flex-col items-center gap-5 sm:mt-8 sm:gap-[22px]">
             <h2 className="font-display text-5xl font-medium leading-tight tracking-tight text-balance sm:text-6xl">
               Everything we know{" "}
               <br className="hidden sm:inline" />
@@ -151,7 +151,7 @@ export default function Home() {
               </p>
               <Link
                 href="/philosophy"
-                className="mt-5 inline-block font-mono text-sm transition-opacity hover:opacity-60"
+                className="mt-5 inline-block font-body text-sm transition-opacity hover:opacity-60"
               >
                 How we invest &rarr;
               </Link>
