@@ -135,7 +135,7 @@ export default function Home() {
             Our Investment Philosophy
           </p>
           <div className="mt-6 flex flex-col items-center gap-5 sm:mt-8 sm:gap-7">
-            <h2 className="font-display text-[40px] font-medium leading-tight tracking-tight sm:text-6xl xl:text-[68px]">
+            <h2 className="font-display text-4xl font-medium leading-tight tracking-tight sm:text-5xl lg:text-[52px]">
               <span className="inline-block">We search broadly.</span>{" "}
               <span className="inline-block">We invest selectively.</span>
             </h2>
